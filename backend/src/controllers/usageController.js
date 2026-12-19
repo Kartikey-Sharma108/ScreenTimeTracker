@@ -29,7 +29,7 @@ async function syncDailyUsage(req, res, next) {
     ).lean();
 
     console.log(
-      `[SYNC] OK | date=${date} | total=${formatDuration(totalScreenTimeSec)} (${totalScreenTimeSec}s) | apps=${apps.length} | at=${syncedAt.toISOString()}`
+      `[SYNC] OKAY | date=${date} | total=${formatDuration(totalScreenTimeSec)} (${totalScreenTimeSec}s) | apps=${apps.length} | at=${syncedAt.toISOString()}`
     );
 
     return res.status(200).json({
